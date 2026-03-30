@@ -14,7 +14,7 @@ class Usuario(AbstractUser):
     perfil = models.CharField(
         max_length=20,
         choices=Perfis.choices,
-        default=Perfis.ATENDENTE,
+        default=Perfis.GESTOR,
         verbose_name='Perfil de Acesso'
     )
 
